@@ -1,0 +1,61 @@
+{
+  "name": "use-keyboard-viewport",
+  "version": "0.1.0",
+  "description": "React hooks & component for fixing mobile web virtual keyboard overlap with position:fixed bottom elements. Works on iOS Safari, Android Chrome, and all modern browsers.",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "typecheck": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "react": ">=17.0.0",
+    "react-dom": ">=17.0.0"
+  },
+  "peerDependenciesMeta": {
+    "react-dom": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.30",
+    "@types/react-dom": "^18.3.7",
+    "tsup": "^8.5.1",
+    "typescript": "^5.9.3"
+  },
+  "keywords": [
+    "react",
+    "keyboard",
+    "viewport",
+    "mobile",
+    "ios",
+    "ios-safari",
+    "android",
+    "android-chrome",
+    "visual-viewport",
+    "virtual-keyboard",
+    "keyboard-avoidance",
+    "fixed",
+    "bottom",
+    "hook"
+  ],
+  "author": "Dahee Hwang",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/project-hh-npm/use-keyboard-viewport.git"
+  },
+  "files": [
+    "dist"
+  ],
+  "sideEffects": false
+}
